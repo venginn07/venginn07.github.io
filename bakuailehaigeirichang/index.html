@@ -1,0 +1,867 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>开心天堂_城市治愈乐园推荐_周末放松与快乐体验</title>
+<meta name="description" content="开心天堂是面向都市人的治愈乐园品牌，提供周末放松、情绪疗愈、亲子游玩与主题体验，分享真实攻略与活动资讯，帮你找到身边的快乐角落。">
+<meta name="keywords" content="开心天堂,治愈乐园,周末放松,情绪疗愈,亲子游玩,城市快乐体验">
+<meta property="og:title" content="开心天堂_城市治愈乐园推荐_周末放松与快乐体验">
+<meta property="og:description" content="开心天堂是面向都市人的治愈乐园品牌，提供周末放松、情绪疗愈、亲子游玩与主题体验，分享真实攻略与活动资讯。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f4d47'/%3E%3Cpath d='M32 48s-16-9.5-16-21a9 9 0 0 1 16-5.6A9 9 0 0 1 48 27c0 11.5-16 21-16 21z' fill='%23ffb703'/%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#1f4d47;
+  --brand-2:#2f7d6f;
+  --accent:#ffb703;
+  --accent-2:#f4793b;
+  --ink:#16302c;
+  --muted:#5b7377;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --line:#dbe7e4;
+  --shadow:0 12px 32px rgba(22,48,44,.10);
+  --radius:18px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.8rem,4.2vw,3rem);letter-spacing:.5px}
+h2{font-size:clamp(1.4rem,2.8vw,2.1rem)}
+h3{font-size:clamp(1.05rem,1.7vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(var(--maxw),92vw);margin-inline:auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.5rem;
+  font-weight:800;font-size:1.2rem;color:var(--brand);
+  letter-spacing:1px;text-decoration:none;
+}
+.logo:hover{text-decoration:none}
+.logo .dot{
+  width:1.25rem;height:1.25rem;border-radius:50%;
+  background:radial-gradient(circle at 35% 35%,var(--accent),var(--accent-2));
+  box-shadow:0 0 0 4px rgba(255,183,3,.18);
+  display:inline-block;
+}
+.nav{margin-left:auto}
+.nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0}
+.nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  color:var(--ink);font-weight:600;font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:rgba(47,125,111,.12);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+.burger{
+  display:none;margin-left:auto;background:var(--card);
+  border:1px solid var(--line);border-radius:12px;
+  width:2.7rem;height:2.7rem;cursor:pointer;
+  align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.burger span{display:block;width:1.25rem;height:2px;background:var(--brand);border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 12% 18%,rgba(255,183,3,.22),transparent 42%),
+    radial-gradient(circle at 88% 8%,rgba(47,125,111,.20),transparent 45%),
+    linear-gradient(160deg,#eaf3f1,#f7fbfa 60%,#eef6f4);
+  padding:clamp(2.2rem,6vw,4.5rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center}
+.badge{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--card);border:1px solid var(--line);
+  color:var(--brand-2);font-weight:700;font-size:.85rem;
+  padding:.35rem .9rem;border-radius:999px;margin-bottom:1rem;
+  box-shadow:0 6px 16px rgba(22,48,44,.06);
+}
+.hero h1 span{color:var(--brand-2)}
+.hero-lead{font-size:clamp(1rem,1.5vw,1.12rem);color:var(--muted);max-width:36em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.75rem 1.5rem;border-radius:999px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;font-size:.98rem;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn:active{transform:translateY(1px) scale(.99)}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 10px 22px rgba(47,125,111,.28)}
+.btn-primary:hover{text-decoration:none;box-shadow:0 14px 28px rgba(47,125,111,.36);transform:translateY(-2px)}
+.btn-ghost{background:var(--card);color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{text-decoration:none;border-color:var(--brand-2);color:var(--brand-2);transform:translateY(-2px)}
+.hero-art{
+  border-radius:26px;overflow:hidden;box-shadow:var(--shadow);
+  border:6px solid #fff;position:relative;
+  transform:rotate(-1.2deg);
+}
+.hero-art img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-art figcaption{
+  position:absolute;left:0;right:0;bottom:0;
+  padding:.9rem 1.1rem;color:#fff;font-size:.86rem;
+  background:linear-gradient(transparent,rgba(18,42,38,.78));
+}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.1rem;text-align:center;box-shadow:0 6px 18px rgba(22,48,44,.05);
+}
+.stat strong{display:block;font-size:clamp(1.3rem,2.4vw,1.75rem);color:var(--brand)}
+.stat span{font-size:.85rem;color:var(--muted)}
+
+/* section base */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{max-width:46em;margin-bottom:1.8rem}
+.sec-head .eyebrow{
+  color:var(--accent-2);font-weight:800;font-size:.82rem;letter-spacing:2px;
+  text-transform:uppercase;margin-bottom:.4rem;display:block;
+}
+.sec-head p{color:var(--muted);margin-bottom:0}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 6px 18px rgba(22,48,44,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bfd9d3}
+.card figure{margin:0;position:relative;overflow:hidden}
+.card figure img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover figure img{transform:scale(1.06)}
+.card-tag{
+  position:absolute;top:.8rem;left:.8rem;
+  background:rgba(255,255,255,.94);color:var(--brand);
+  font-size:.76rem;font-weight:800;padding:.25rem .7rem;border-radius:999px;
+  border:1px solid var(--line);
+}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.4em}
+.card-body p{color:var(--muted);font-size:.94rem;flex:1}
+.card-meta{display:flex;align-items:center;gap:.7rem;margin-top:.8rem;font-size:.85rem;color:var(--muted)}
+.like-btn{
+  margin-left:auto;background:rgba(244,121,59,.10);color:var(--accent-2);
+  border:1px solid rgba(244,121,59,.28);border-radius:999px;
+  padding:.3rem .75rem;font-weight:700;cursor:pointer;font-size:.85rem;
+  transition:.2s;
+}
+.like-btn:hover{background:rgba(244,121,59,.2)}
+.like-btn.liked{background:var(--accent-2);color:#fff;border-color:var(--accent-2)}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink);
+  padding:.42rem 1rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{display:flex;gap:.6rem;margin-bottom:1rem}
+.search-box input{
+  flex:1;padding:.7rem 1rem;border-radius:12px;border:1px solid var(--line);
+  font-size:1rem;background:var(--card);color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 4px rgba(47,125,111,.14)}
+.empty-tip{display:none;padding:1.2rem;text-align:center;color:var(--muted);background:var(--card);border-radius:var(--radius);border:1px dashed var(--line)}
+
+/* guide list */
+.guide-list{display:grid;gap:1rem}
+.guide-item{
+  display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.2rem;transition:.2s;
+}
+.guide-item:hover{border-color:#bfd9d3;box-shadow:0 8px 22px rgba(22,48,44,.07)}
+.guide-num{
+  width:2.4rem;height:2.4rem;border-radius:12px;display:grid;place-items:center;
+  background:rgba(47,125,111,.12);color:var(--brand);font-weight:800;
+}
+.guide-item h3{margin-bottom:.2em;font-size:1.02rem}
+.guide-item p{margin:0;color:var(--muted);font-size:.9rem}
+.fav-btn{
+  background:var(--card);border:1px solid var(--line);border-radius:999px;
+  padding:.4rem .9rem;font-weight:700;font-size:.85rem;cursor:pointer;color:var(--muted);
+  transition:.2s;white-space:nowrap;
+}
+.fav-btn:hover{border-color:var(--accent)}
+.fav-btn.saved{background:var(--accent);color:var(--ink);border-color:var(--accent)}
+
+/* faq */
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:.7rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q::after{content:"+";font-size:1.3rem;color:var(--brand-2);transition:.25s;line-height:1}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--muted);font-size:.94rem}
+.faq-a div{padding:0 1.2rem 1.1rem}
+.faq-item.open .faq-a{max-height:22rem}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand),#17403a 55%,var(--brand-2));
+  color:#fff;border-radius:26px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.4fr .6fr;gap:1.5rem;align-items:center;
+  box-shadow:var(--shadow);
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:rgba(255,255,255,.82);margin-bottom:0}
+.cta-actions{display:flex;flex-direction:column;gap:.7rem}
+.btn-light{background:#fff;color:var(--brand)}
+.btn-light:hover{background:var(--accent);color:var(--ink);text-decoration:none;transform:translateY(-2px)}
+
+/* footer */
+.site-footer{background:#14312c;color:#c8dcd8;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7em}
+.site-footer a{color:#c8dcd8}
+.site-footer a:hover{color:var(--accent)}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.92rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;
+  font-size:.85rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#9db9b4;
+}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:var(--brand);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:99;
+  box-shadow:0 12px 26px rgba(22,48,44,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;
+  border-radius:50%;border:none;background:var(--brand);color:#fff;font-size:1.2rem;
+  cursor:pointer;opacity:0;pointer-events:none;transition:.25s;z-index:60;
+  box-shadow:0 10px 22px rgba(22,48,44,.28);
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-art{transform:none;order:-1}
+  .cta-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:flex}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--card);border-bottom:1px solid var(--line);
+    box-shadow:0 14px 26px rgba(22,48,44,.12);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .nav.open{max-height:26rem}
+  .nav ul{flex-direction:column;padding:.6rem 1rem 1rem;gap:.2rem}
+  .nav a{padding:.65rem .9rem;border-radius:12px}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr;gap:.7rem}
+  .guide-item{grid-template-columns:auto 1fr;row-gap:.6rem}
+  .fav-btn{grid-column:1/-1;justify-self:start}
+  .footer-grid{grid-template-columns:1fr}
+  .search-box{flex-direction:column}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="开心天堂首页"><span class="dot" aria-hidden="true"></span>开心天堂</a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainnav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌理念</a></li>
+        <li><a href="#experiences">快乐体验</a></li>
+        <li><a href="#guides">游玩攻略</a></li>
+        <li><a href="#calendar">活动日历</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">城市治愈乐园 · 2026 冬季开放中</span>
+        <h1>把快乐还给日常，<span>开心天堂</span>就在身边</h1>
+        <p class="hero-lead">开心天堂是一座为都市人设计的小型治愈乐园。我们相信快乐不需要远行：一条泡泡步道、一场草地音乐、一次和孩子的追逐，都可以成为一天里最亮的记忆。这里集合了放松体验、亲子游玩、情绪疗愈与主题市集，帮你在周末找到真正属于自己的轻松时光。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#experiences">探索快乐体验</a>
+          <a class="btn btn-ghost" href="#guides">查看游玩攻略</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><strong data-count="128">128</strong><span>主题体验项目</span></div>
+          <div class="stat"><strong data-count="36">36</strong><span>城市服务站点</span></div>
+          <div class="stat"><strong data-count="92">92</strong><span>平均好评率 %</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=900&q=70" alt="阳光穿过树林的开心天堂户外草地，人群在草地上享受轻松周末" loading="eager">
+        <figcaption>开心天堂 · 城市边缘的绿色治愈角落</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Brand Spirit</span>
+        <h2>开心天堂想做的事很简单：让情绪有地方安放</h2>
+        <p>我们把乐园拆解成三个关键词——放松、陪伴、轻幸福。不是刺激的过山车，而是可以慢慢走、慢慢笑、慢慢待的空间。每一处装置、每一场活动，都在提醒你：此刻值得。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=800&q=70" alt="开心天堂的自然草地与木质座椅，适合安静独处的放松角落" loading="lazy">
+            <span class="card-tag">放松</span>
+          </figure>
+          <div class="card-body">
+            <h3>给大脑放个假</h3>
+            <p>在开心天堂的静谧区，你可以什么都不做。风铃、树影、缓慢的音律，让注意力从工作群消息里慢慢抽离，十五分钟就能感到呼吸变轻。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=800&q=70" alt="家长与孩子在开心天堂亲子草坪上共同玩耍的温馨场景" loading="lazy">
+            <span class="card-tag">陪伴</span>
+          </figure>
+          <div class="card-body">
+            <h3>把关系拉得更近</h3>
+            <p>我们设计了许多需要两个人协作的小游戏：一起搭起泡泡塔、一起完成拼图树。开心天堂不做旁观式的游乐，而是让陪伴发生在每一次互动里。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="开心天堂黄昏时分的灯光装置，营造温柔梦幻的傍晚氛围" loading="lazy">
+            <span class="card-tag">轻幸福</span>
+          </figure>
+          <div class="card-body">
+            <h3>把日常过亮一点</h3>
+            <p>傍晚的灯串、街角的爱心留言墙、随机出现的小惊喜，都是开心天堂留给普通日子的注脚。幸福不必宏大，它常常藏在很小的细节里。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="experiences">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Experiences</span>
+        <h2>开心天堂的六类核心体验</h2>
+        <p>按你的心情挑一类就好。点击下方标签筛选，也可以直接输入关键词搜索，最快找到此刻最想要的那份轻松。</p>
+      </div>
+
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索体验，例如：泡泡、亲子、夜晚、疗愈…" aria-label="搜索开心天堂的体验项目">
+      </div>
+      <div class="filter-bar" id="filterBar" role="tablist" aria-label="体验分类筛选">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="calm" role="tab" aria-selected="false">静心放松</button>
+        <button class="chip" data-filter="family" role="tab" aria-selected="false">亲子陪伴</button>
+        <button class="chip" data-filter="night" role="tab" aria-selected="false">夜晚灯光</button>
+        <button class="chip" data-filter="play" role="tab" aria-selected="false">趣味互动</button>
+      </div>
+
+      <div class="grid-3" id="expGrid">
+        <article class="card exp-card" data-cat="calm" data-words="静心 放松 呼吸 森林 疗愈 安静">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70" alt="开心天堂森林疗愈步道，阳光透过树叶洒在地面上" loading="lazy">
+            <span class="card-tag">静心放松</span>
+          </figure>
+          <div class="card-body">
+            <h3>森林呼吸疗愈步道</h3>
+            <p>全长约800米的环形步道，沿途设置三处呼吸提示点。跟着节拍器缓缓吸气、呼气，把攒了一周的紧绷慢慢放下，适合一个人安静走完。</p>
+            <div class="card-meta">
+              <span>时长 30 分钟</span>
+              <button class="like-btn" data-like="0" aria-label="为森林呼吸疗愈步道点赞">♡ <span>126</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card exp-card" data-cat="play" data-words="泡泡 趣味 互动 追跑 童年 笑声">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1518091043644-c1d4457512c6?auto=format&fit=crop&w=800&q=70" alt="开心天堂泡泡广场上漫天飞舞的透明泡泡，游客伸手触碰" loading="lazy">
+            <span class="card-tag">趣味互动</span>
+          </figure>
+          <div class="card-body">
+            <h3>泡泡云朵广场</h3>
+            <p>每个整点开启十分钟泡泡雨，大朋友小朋友都能伸手去碰。开心天堂的泡泡液配方温和，落在头发上也不会黏腻，适合拍照和追跑。</p>
+            <div class="card-meta">
+              <span>每小时一次</span>
+              <button class="like-btn" data-like="0" aria-label="为泡泡云朵广场点赞">♡ <span>341</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card exp-card" data-cat="family" data-words="亲子 陪伴 孩子 拼图 木屋 手工">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=800&q=70" alt="开心天堂亲子手工木屋内的孩子与家长共同完成拼图树" loading="lazy">
+            <span class="card-tag">亲子陪伴</span>
+          </figure>
+          <div class="card-body">
+            <h3>拼图树小屋</h3>
+            <p>每个家庭领取一套木片，合作拼成一棵属于自己的小树，再挂上写下心愿的标签。完成的作品可以在开心天堂的展示墙停留一整周。</p>
+            <div class="card-meta">
+              <span>适合 4 岁以上</span>
+              <button class="like-btn" data-like="0" aria-label="为拼图树小屋点赞">♡ <span>208</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card exp-card" data-cat="night" data-words="夜晚 灯光 灯串 星空 黄昏 浪漫">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="开心天堂夜色中的星灯长廊，暖色灯光沿路径延伸" loading="lazy">
+            <span class="card-tag">夜晚灯光</span>
+          </figure>
+          <div class="card-body">
+            <h3>星灯长廊</h3>
+            <p>入夜后整条长廊亮起三千盏小灯，微风吹过像星星在低语。开心天堂建议在这里放慢脚步，听一段现场钢琴，把一整天的话轻轻说完。</p>
+            <div class="card-meta">
+              <span>18:30 后开放</span>
+              <button class="like-btn" data-like="0" aria-label="为星灯长廊点赞">♡ <span>274</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card exp-card" data-cat="calm" data-words="音律 音乐 疗愈 冥想 声音 松弛">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?auto=format&fit=crop&w=800&q=70" alt="开心天堂声音疗愈亭内悬挂的金属风铃，营造安静氛围" loading="lazy">
+            <span class="card-tag">静心放松</span>
+          </figure>
+          <div class="card-body">
+            <h3>声音疗愈亭</h3>
+            <p>半开放的小木亭里悬着风铃与颂钵，随手一碰就是一段自然的音律。不开心天堂不需要你会乐器，只要愿意坐下来听一会儿就足够了。</p>
+            <div class="card-meta">
+              <span>自由进入</span>
+              <button class="like-btn" data-like="0" aria-label="为声音疗愈亭点赞">♡ <span>159</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card exp-card" data-cat="play" data-words="留言 爱心 卡片 互动 心情 打卡">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70" alt="开心天堂爱心留言墙，贴满游客手写的心情卡片" loading="lazy">
+            <span class="card-tag">趣味互动</span>
+          </figure>
+          <div class="card-body">
+            <h3>爱心留言墙</h3>
+            <p>写下今天最想记住的一句话，贴到墙上。开心天堂每周会挑选二十张卡片做成电子明信片，让陌生人的温柔以另一种方式继续传递。</p>
+            <div class="card-meta">
+              <span>全天开放</span>
+              <button class="like-btn" data-like="0" aria-label="为爱心留言墙点赞">♡ <span>186</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的体验，换个关键词试试，比如“亲子”或“夜晚”。</p>
+    </div>
+  </section>
+
+  <section id="guides">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Guides</span>
+        <h2>第一次来开心天堂？看看这份游玩攻略</h2>
+        <p>把攻略收藏起来，到现场按顺序走一遍，基本不会错过任何亮点。点击右侧星标即可加入你的收藏清单。</p>
+      </div>
+      <div class="guide-list" id="guideList">
+        <div class="guide-item">
+          <span class="guide-num">01</span>
+          <div>
+            <h3>错峰入场，先从静谧区开始</h3>
+            <p>上午十点前入园人最少，先走森林呼吸疗愈步道，把节奏放慢，再进入热闹的泡泡广场，体验会更舒服。</p>
+          </div>
+          <button class="fav-btn" data-fav="0">☆ 收藏</button>
+        </div>
+        <div class="guide-item">
+          <span class="guide-num">02</span>
+          <div>
+            <h3>亲子家庭优先预约拼图树小屋</h3>
+            <p>每场仅容纳十二组家庭，建议提前一天在开心天堂小程序锁定时段，避免现场排队等待。</p>
+          </div>
+          <button class="fav-btn" data-fav="0">☆ 收藏</button>
+        </div>
+        <div class="guide-item">
+          <span class="guide-num">03</span>
+          <div>
+            <h3>傍晚留到星灯长廊亮起</h3>
+            <p>秋冬季节大约十八点三十分亮灯，提前十分钟在长廊入口处等候，能拍到没有人群遮挡的最美画面。</p>
+          </div>
+          <button class="fav-btn" data-fav="0">☆ 收藏</button>
+        </div>
+        <div class="guide-item">
+          <span class="guide-num">04</span>
+          <div>
+            <h3>带一件轻外套和一双软底鞋</h3>
+            <p>开心天堂的大部分路线是草地与木栈道，软底鞋走起来更轻松；夜里风大，薄外套能让你安心看完灯光。</p>
+          </div>
+          <button class="fav-btn" data-fav="0">☆ 收藏</button>
+        </div>
+        <div class="guide-item">
+          <span class="guide-num">05</span>
+          <div>
+            <h3>把留言墙当作最后一站</h3>
+            <p>离园前写一张卡片，把今天的心情留在开心天堂。很多游客说，那句写下来的话，比照片更让人念念不忘。</p>
+          </div>
+          <button class="fav-btn" data-fav="0">☆ 收藏</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="calendar">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Calendar</span>
+        <h2>开心天堂近期活动日历</h2>
+        <p>我们每月安排不同类型的主题活动，从草地音乐会到亲子市集，让每一次到访都有新鲜感。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=70" alt="开心天堂草地音乐会上观众挥舞灯光的场景" loading="lazy">
+            <span class="card-tag">草地音乐会</span>
+          </figure>
+          <div class="card-body">
+            <h3>周末草地慢音乐 · 冬季专场</h3>
+            <p>2026 年 1 月 10 日至 11 日，连续两晚的轻民谣演出。开心天堂邀请本地独立音乐人登台，观众可以自带坐垫，在草地上随意坐下听歌。名额有限，需提前预约。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=70" alt="开心天堂亲子市集摊位，家长与孩子挑选手工小物" loading="lazy">
+            <span class="card-tag">亲子市集</span>
+          </figure>
+          <div class="card-body">
+            <h3>小手工 · 亲子共作市集</h3>
+            <p>2026 年 1 月 24 日，邀请二十组家庭共同参与木片、黏土与布艺创作。开心天堂提供全部材料，作品可带回家，现场还有故事姐姐陪伴讲绘本。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=800&q=70" alt="开心天堂夜灯节中悬挂的彩色灯笼与游客剪影" loading="lazy">
+            <span class="card-tag">夜灯节</span>
+          </figure>
+          <div class="card-body">
+            <h3>星灯长廊 · 夜灯节</h3>
+            <p>2026 年 2 月 7 日至 14 日，星灯长廊将更换全新灯组，并增设心愿灯笼书写区。每晚十九点还有一场安静的光影巡游，适合情侣与好友结伴同行。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=70" alt="开心天堂室内静心空间，人们围坐参加呼吸体验工作坊" loading="lazy">
+            <span class="card-tag">静心工作坊</span>
+          </figure>
+          <div class="card-body">
+            <h3>一小时呼吸与放松工作坊</h3>
+            <p>2026 年 2 月 21 日，每场二十人。由开心天堂的引导师带领完成三段式呼吸练习，帮助参与者识别并释放日常压力，现场提供热茶与眼罩。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于开心天堂的几个常见问题</h2>
+        <p>如果这里没有解答你的疑问，可以在页面下方联系我们，我们会尽快回复。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item open">
+          <button class="faq-q" aria-expanded="true">开心天堂适合带多大的孩子来？<span></span></button>
+          <div class="faq-a"><div>大部分体验项目适合 4 岁以上儿童。拼图树小屋需要孩子独立完成部分拼插动作，建议家长全程陪同；泡泡广场与留言墙则不限年龄，学龄前儿童也能参与。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">入园需要提前预约吗？<span></span></button>
+          <div class="faq-a"><div>常规入园可直接到现场购票。但亲子工作坊、草地音乐会和夜灯节的特定时段需要提前预约，建议关注开心天堂官方小程序，避免错过名额。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">雨雪天气会正常开放吗？<span></span></button>
+          <div class="faq-a"><div>开心天堂的室内空间——声音疗愈亭、拼图树小屋与静心工作坊——在雨雪天照常开放，户外步道视安全情况临时关闭，现场会发布调整提示。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以带宠物一起进园吗？<span></span></button>
+          <div class="faq-a"><div>可以。开心天堂设有宠物友好路线，需使用牵引绳并自行清理排泄物。出于安全考虑，泡泡云朵广场与亲子手工区暂不对宠物开放。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">园区内可以拍照直播吗？<span></span></button>
+          <div class="faq-a"><div>欢迎拍照分享，但请避开其他游客的正面肖像，也不要长时间占据通道。涉及商业拍摄或大型直播设备，请提前与开心天堂运营团队沟通。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把开心天堂装进你的周末计划</h2>
+          <p>订阅我们的活动提醒，第一时间收到开放时间、主题活动和亲子场次信息。也欢迎你复制页面链接，分享给那个总说“最近有点累”的朋友。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-light" id="copyLink">复制分享链接</button>
+          <a class="btn btn-light" href="#experiences">回到体验列表</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>开心天堂</h3>
+        <p>开心天堂是一个为都市人打造的治愈乐园品牌，专注于周末放松、亲子陪伴与情绪疗愈体验，让快乐重新回到日常。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#experiences">快乐体验</a></li>
+          <li><a href="#guides">游玩攻略</a></li>
+          <li><a href="#calendar">活动日历</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与关注</h3>
+        <ul>
+          <li>客服热线：400-820-2026</li>
+          <li>开放时间：每日 09:30—21:30</li>
+          <li>合作邮箱：hello@kaixintiantang.example</li>
+          <li><a href="#faq">常见问题解答</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 开心天堂 · 城市治愈乐园</span>
+      <span>本页信息更新于 2026 年 12 月 24 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"开心天堂",
+  "description":"开心天堂是面向都市人的治愈乐园品牌，提供周末放松、情绪疗愈、亲子游玩与主题体验。",
+  "url":"https://www.kaixintiantang.example/",
+  "slogan":"把快乐还给日常",
+  "foundingDate":"2019",
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "telephone":"400-820-2026",
+    "contactType":"customer service",
+    "areaServed":"CN",
+    "availableLanguage":"zh-CN"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"开心天堂",
+  "url":"https://www.kaixintiantang.example/",
+  "inLanguage":"zh-CN",
+  "description":"开心天堂官网，提供城市治愈乐园的体验项目、游玩攻略与活动日历。"
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 分类筛选 + 关键词搜索
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('.exp-card');
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.dataset.cat === currentFilter;
+      var text = (card.textContent + ' ' + (card.dataset.words || '')).toLowerCase();
+      var kwOk = kw === '' || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 150);
+  });
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var numSpan = btn.querySelector('span');
+      var n = parseInt(numSpan.textContent, 10);
+      numSpan.textContent = liked ? n + 1 : n - 1;
+      var heart = btn.childNodes[0];
+      if(heart && heart.nodeType === 3){
+        heart.textContent = liked ? '♥ ' : '♡ ';
+      }
+      showToast(liked ? '已为这项体验点赞' : '已取消点赞');
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏清单' : '已从收藏清单移除');
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制，快去分享吧'); }, function(){ fallbackCopy(url); });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('链接已复制，快去分享吧'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  // 导航高亮
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a[href^="#"]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window && sections.length){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){ a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id); });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
